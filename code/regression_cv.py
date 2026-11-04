@@ -100,7 +100,7 @@ def train_validate_model(args):
     :return: metric (model, res, true, pred) model, performance if val exists, predicted values
     """
     try:
-        m, params, train, features, target, val, smote, neighbors, curr = args
+        m, params, train, model_type, features, target, val, smote, neighbors, curr = args
 
         # Get data param
         if len(train.data.unique()) > 1:
